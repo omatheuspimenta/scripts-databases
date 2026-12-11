@@ -1,0 +1,9 @@
+threshold	term	estimate	wald_low	wald_high	n_resamples	boot_low	boot_high
+TPM > 0	Saccharum hybrid cultivar (non-R570)	-7174	-9520	-4827	1000	-11083	-3257
+TPM > 0	Saccharum officinarum	-9461	-12720	-6203	1000	-15984	-4313
+TPM > 0	Saccharum spontaneum	-17277	-19842	-14713	1000	-23204	-13337
+TPM > 0	Tripidium arundinaceum (outgroup)	-30329	-36187	-24471	621	-34128	-26616
+TPM >= 1	Saccharum hybrid cultivar (non-R570)	-8866	-11221	-6511	1000	-15173	-3556
+TPM >= 1	Saccharum officinarum	-10047	-13297	-6796	1000	-16917	-4118
+TPM >= 1	Saccharum spontaneum	-17528	-20106	-14951	1000	-23608	-11942
+TPM >= 1	Tripidium arundinaceum (outgroup)	-20276	-26188	-14364	621	-26588	-15270

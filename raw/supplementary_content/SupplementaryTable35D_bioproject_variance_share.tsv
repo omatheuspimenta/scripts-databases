@@ -1,0 +1,3 @@
+threshold	icc_bioproject
+TPM > 0	0.702
+TPM >= 1	0.674

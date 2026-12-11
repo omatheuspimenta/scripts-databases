@@ -51,6 +51,13 @@ These scripts are designed for automated data retrieval and database management:
 - `get_doi_from_url.py`: Uses Selenium to scrape and extract DOIs from various web URLs.
 - `get_scholar.py`: Scrapes Google Scholar to find missing DOIs and PMIDs for BioProjects.
 - `merge_qc.py`: Left-joins the RNA-seq metadata (`rna_sugarcane.csv`) with the run-level QC table (`TableS2_run_level_qc.tsv`) and writes the combined table to CSV. Paths can be overridden with `--rna`, `--qc` and `--out`.
+- `build_worked_example_selection_table.py`: builds Supplementary Table 36 (selection stages and per-BioProject decisions) from the design audit written by the worked example.
+- `sensitivity_tpm1_genes.py`: gene losses and gains at TPM > 0 and TPM >= 1, pooled and within BioProject (Supplementary Table 35E).
+
+### R scripts
+
+- `sensitivity_tpm1_models.R`: refits the gene-detection mixed model at TPM >= 1, with BioProject cluster-bootstrap intervals (Supplementary Tables 35A-35D).
+- `make_sf15_model_adjusted.R`, `make_sf17_shared_study.R`: regenerate Supplementary Figures 15 and 17.
 
 ### Jupyter Notebooks
 

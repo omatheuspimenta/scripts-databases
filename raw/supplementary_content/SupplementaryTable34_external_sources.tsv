@@ -1,0 +1,123 @@
+bioproject	source_type	doi	pmid	other_link	publication_link_evidence	curated_fields	n_external_values
+PRJEB41560	publication	10.3389/fpls.2021.668623	34305969		BioProject accession cited in the article full text (Europe PMC)	trait;trait_ontology;treatment;treatment_ontology	144
+PRJEB44480	publication	10.1038/s41598-025-86463-4	39833334		BioProject accession cited in the article full text (Europe PMC)	rainfall;soil_fertilized	720
+PRJEB44944	publication	10.1186/s12870-022-03501-3	35300591		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions	20
+PRJEB7529	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJEB7529	no publication found (NCBI, Europe PMC, Crossref)	genotype	3
+PRJNA1010968	publication	10.3389/fpls.2024.1334907	38476689		BioProject accession cited in the article full text (Europe PMC)	time;time_ontology	24
+PRJNA1051631	publication	10.1007/s00497-024-00503-z	38844561		article title matches the BioProject title	growth_conditions	17
+PRJNA1075467	publication	10.1016/j.genrep.2025.102149			article title matches the BioProject title	genotype;growth_conditions;lat lon	84
+PRJNA1083323	publication	10.1038/s41467-024-47390-6	38589412		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	40
+PRJNA1109933	publication	10.3390/plants14101502	40431067		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions	36
+PRJNA1125051	publication	10.1186/s12870-025-06895-y	40702468		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;trait;trait_ontology	54
+PRJNA1127307	publication	10.1111/ppl.70306	40481790		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	24
+PRJNA1135804	publication	10.1111/tpj.70019	39985806		article title matches the BioProject title	growth_conditions	24
+PRJNA1151152	publication	10.1093/pcp/pcae146	39698991		article subject and curated values match the BioProject description	genotype;growth_conditions	24
+PRJNA1176579	publication	10.1111/ppl.70612	41170672		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;soil_fertilized;soil_type;trait;trait_ontology	240
+PRJNA1194315	publication	10.1016/j.plaphy.2025.110354	40795431		article subject and curated values match the BioProject description	genotype;growth_conditions;trait	60
+PRJNA1196418	publication	10.3390/ijms26083490	40331937		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;trait;trait_ontology	60
+PRJNA1200917	publication	10.3389/fpls.2024.1502649	39850208		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	34
+PRJNA1207606	publication	10.3389/fpls.2025.1551783	40161227		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	60
+PRJNA1265644	publication	10.1126/sciadv.adr9432	41861008		NCBI BioProject-PubMed link	country;genotype	12
+PRJNA1293820	publication	10.1016/j.still.2025.106971			article title matches the BioProject title	growth_conditions	24
+PRJNA1296849	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1296849	no publication found (NCBI, Europe PMC, Crossref)	genotype	1
+PRJNA1305544	publication	10.3389/fpls.2025.1687280	41281310		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;treatment;treatment_ontology	72
+PRJNA1309697	publication	10.3389/fpls.2025.1703046	41358349		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;time;time_ontology;trait;trait_ontology;treatment;treatment_ontology	84
+PRJNA1353852	publication	10.1126/science.adx1616	41643009		article title matches the BioProject title	country	44
+PRJNA244522	publication	10.1186/s12870-015-0694-z	26714767		NCBI BioProject-PubMed link	country;growth_conditions;tissue	21
+PRJNA281747	publication	10.1186/1472-6750-14-83	25209261		NCBI BioProject-PubMed link	growth_conditions	3
+PRJNA291816	publication	10.1371/journal.pone.0162237	27583836		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon;time;time_ontology;trait;trait_ontology;treatment;treatment_ontology	66
+PRJNA293771	publication	10.1186/s12864-016-2552-2	26946183		NCBI BioProject-PubMed link	growth_conditions;time;time_ontology	18
+PRJNA317338	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA317338	no publication found (NCBI, Europe PMC, Crossref)	country	4
+PRJNA335885	publication	10.1038/s41598-018-22798-5	29535363		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon	108
+PRJNA339462	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA339462	no publication found (NCBI, Europe PMC, Crossref)	genotype	18
+PRJNA347369	publication	10.1186/s12864-017-4158-8	29020919		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;lat lon	66
+PRJNA356226	publication	10.3389/fgene.2019.00654	31396260		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon	160
+PRJNA383616	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA383616	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions;treatment;treatment_ontology	24
+PRJNA415122	publication	10.1371/journal.pone.0197840	29795614		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;trait;trait_ontology	15
+PRJNA428022	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA428022	no publication found (NCBI, Europe PMC, Crossref)	Organism	4
+PRJNA429786	publication	10.1186/s12864-019-6201-4	31699032		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	9
+PRJNA436063	publication	10.1186/s12870-018-1536-6	30526526		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	12
+PRJNA474042	publication	10.1007/s12042-019-09221-7			article subject and curated values match the BioProject description	growth_conditions	150
+PRJNA480179	technical report			https://elibrary.sugarresearch.com.au/items/675bfaa6-ea76-4ff5-937d-25df283a8cef	source recorded at curation	growth_conditions	129
+PRJNA504395	publication	10.1371/journal.pone.0245613	33529190		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;trait;trait_ontology	36
+PRJNA507678	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA507678	no publication found (NCBI, Europe PMC, Crossref)	trait;trait_ontology	20
+PRJNA528576	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA528576	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions;trait;trait_ontology	8
+PRJNA533093	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA533093	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions	24
+PRJNA541294	publication	10.1186/s12870-019-1882-z	31253103		NCBI BioProject-PubMed link	country;time;time_ontology	36
+PRJNA545885	publication	10.1007/s11120-019-00706-w	31900791		NCBI BioProject-PubMed link	tissue;tissue_ontology;trait;trait_ontology	40
+PRJNA546134	publication	10.1186/s12864-019-6207-y	31694536		BioProject accession cited in the article full text (Europe PMC)	time;time_ontology;trait;trait_ontology	12
+PRJNA555450	publication	10.1186/s12864-023-09185-9	36800937		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;treatment;treatment_ontology	48
+PRJNA580882	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580882	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580883	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580883	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580884	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580884	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580885	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580885	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580886	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580886	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580887	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580887	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580888	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580888	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580889	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580889	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580890	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580890	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580891	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580891	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580892	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580892	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580893	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580893	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580894	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580894	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580895	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580895	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580896	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580896	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580897	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580897	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580898	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580898	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580899	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580899	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580900	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580900	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580901	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580901	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580902	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580902	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580903	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580903	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580904	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580904	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580905	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580905	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580906	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580906	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580907	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580907	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580908	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580908	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580909	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580909	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA580910	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580910	no publication found (NCBI, Europe PMC, Crossref)	Assay Type;country;growth_conditions;tissue;tissue_ontology	5
+PRJNA589716	publication	10.1186/s12864-020-06917-z	32698760		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;trait;trait_ontology	48
+PRJNA590281	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA590281	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions	81
+PRJNA590595	publication	10.1007/s13205-020-02226-0	32399386		BioProject accession cited in the article full text (Europe PMC)	trait;trait_ontology	20
+PRJNA593053	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA593053	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions;soil_type;time;time_ontology;treatment;treatment_ontology	30
+PRJNA598295	NCBI BioProject record			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA598295	value stated in the NCBI BioProject title or description	growth_conditions;lat lon	48
+PRJNA602327	publication	10.1007/s10142-020-00755-8	33068201		NCBI BioProject-PubMed link	country;growth_conditions;time;time_ontology	48
+PRJNA606674	publication	10.1186/s12864-023-09218-3	36973642		BioProject accession cited in the article full text (Europe PMC)	country;growth_conditions	4
+PRJNA628529	publication	10.3390/ijms21239124	33266228		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	24
+PRJNA628577	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA628577	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions;lat lon	72
+PRJNA630147	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA630147	no publication found (NCBI, Europe PMC, Crossref)	lat lon	240
+PRJNA633918	publication	10.1186/s12864-020-07352-w	33494722		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	27
+PRJNA636260	publication	10.3389/fgene.2020.581993	33569078		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;time;time_ontology;treatment;treatment_ontology	72
+PRJNA658777	publication	10.3389/fpls.2020.617020	33469464		BioProject accession cited in the article full text (Europe PMC)	tissue;tissue_ontology	42
+PRJNA667204	publication	10.1007/s00344-021-10437-9			article subject and curated values match the BioProject description	growth_conditions	18
+PRJNA681593	publication	10.1186/s12864-024-11089-1	39695384		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon	16
+PRJNA691914	publication	10.3389/fpls.2021.635784	34211482		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;treatment;treatment_ontology	36
+PRJNA719388	publication	10.3390/plants13111551	38891358		BioProject accession cited in the article full text (Europe PMC)	lat lon;soil_fertilized;treatment;treatment_ontology	36
+PRJNA719604	publication	10.3390/plants11182417	36145817		BioProject accession cited in the article full text (Europe PMC)	trait;trait_ontology	36
+PRJNA723212	publication	10.1186/s12870-021-02989-5	34022806		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions	36
+PRJNA730638	publication	10.3389/fpls.2022.1036764	36311126		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;time;time_ontology;tissue;tissue_ontology	40
+PRJNA735861	publication	10.1080/17429145.2021.2012608			article subject and curated values match the BioProject description	growth_conditions;trait;trait_ontology	36
+PRJNA755736	publication	10.1016/j.gene.2022.146476	35413393		article subject and curated values match the BioProject description	genotype;growth_conditions;lat lon	45
+PRJNA766098	publication	10.3389/fpls.2022.852886	35371161		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions	19
+PRJNA770031	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA770031	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions	24
+PRJNA776107	publication	10.3390/ijms23010569	35008994		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;trait;trait_ontology	120
+PRJNA778336	publication	10.3389/fpls.2022.969826	36325538		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;time;time_ontology;trait;trait_ontology	45
+PRJNA787323	publication	10.1186/s12870-022-03588-8	35484490		BioProject accession cited in the article full text (Europe PMC)	geo_location;growth_conditions;time;time_ontology	40
+PRJNA793161	publication	10.1016/j.indcrop.2022.116104			source recorded at curation	genotype;growth_conditions	36
+PRJNA805530	publication	10.3389/fpls.2022.921536	35783968		BioProject accession cited in the article full text (Europe PMC)	country;growth_conditions;lat lon;soil_fertilized;soil_type;time;time_ontology;tissue;tissue_ontology	108
+PRJNA808768	NCBI BioProject record			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA808768	value stated in the NCBI BioProject title or description	treatment;treatment_ontology	10
+PRJNA811175	institutional repository (UNESP)	10.17616/r31njn39		https://www.re3data.org/repository/r3d100013733	source recorded at curation	growth_conditions;trait;trait_ontology	54
+PRJNA824938	publication	10.3389/fnut.2022.988249	36118771		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	6
+PRJNA835339	publication	10.3389/fpls.2022.992755	36352884		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;time;time_ontology;treatment;treatment_ontology	23
+PRJNA848385	publication	10.3389/fmicb.2022.1009505	36246262		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;lat lon;soil_type;time;time_ontology;treatment;treatment_ontology	94
+PRJNA848400	publication (identifier not recorded at curation)				no indexed publication found (NCBI, Europe PMC, Crossref)	treatment_ontology	6
+PRJNA866695	publication	10.3390/ijms23179737	36077135		BioProject accession cited in the article full text (Europe PMC)	growth_conditions	3
+PRJNA882367	publication	10.3389/fpls.2023.1182461	37223790		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;soil_fertilized;soil_type;trait;trait_ontology;treatment;treatment_ontology	28
+PRJNA885747	publication	10.1016/j.plaphy.2024.109236	39481196		article subject and curated values match the BioProject description	growth_conditions;time;treatment;treatment_ontology	48
+PRJNA893415	publication	10.1186/s12870-023-04073-6	36694139		BioProject accession cited in the article full text (Europe PMC)	genotype;growth_conditions;time;time_ontology	95
+PRJNA910309	NCBI BioProject/BioSample records			https://www.ncbi.nlm.nih.gov/bioproject/PRJNA910309	no publication found (NCBI, Europe PMC, Crossref)	growth_conditions	30
+PRJNA910660	publication	10.3390/agronomy13020348			article subject and curated values match the BioProject description	growth_conditions;lat lon	60
+PRJNA912140	publication	10.1101/2023.08.29.555346			article subject and curated values match the BioProject description	genotype;growth_conditions;trait;trait_ontology	120
+PRJNA937025	publication	10.1038/s41598-023-39970-1	37553413		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon;soil_type;time;time_ontology;treatment;treatment_ontology	29
+PRJNA955119	publication	10.1038/s41598-023-40006-x	37550374		BioProject accession cited in the article full text (Europe PMC)	growth_conditions;lat lon;soil_type	18
+PRJNA974890	publication (identifier not recorded at curation)				no indexed publication found (NCBI, Europe PMC, Crossref)	genotype;growth_conditions;lat lon;soil_fertilized	160

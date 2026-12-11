@@ -1,0 +1,25 @@
+bioproject	runs_water_deficit	runs_control	qc_pass_runs_water_deficit	qc_pass_runs_control	libraries_water_deficit	libraries_control	lane_split_runs	n_genotypes	genotype_confounded_with_treatment	decision	reason
+PRJNA1127307	12	12	12	12	12	12	no	3	no	included	Included: 12 water-deficit and 12 control libraries; 3 genotypes, each present in both groups.
+PRJNA776107	23	6	23	6	23	6	no	2	no	included	Included: 23 water-deficit and 6 control libraries; 2 genotypes, each present in both groups.
+PRJNA808768	5	5	5	5	5	5	no	1	no	included	Included: 5 water-deficit and 5 control libraries; one genotype.
+PRJNA811175	12	6	11	6	11	6	no	2	no	included	Included: 11 water-deficit and 6 control libraries; 2 genotypes, each present in both groups.
+PRJNA428022	0	2	0	0	0	0	no	0		removed at stage 2	Removed at run-level quality control: no run passes.
+PRJNA1125051	0	6	0	6	0	6	no	2		removed at stage 3	Removed: contains only control runs (6 libraries); no water-deficit group.
+PRJNA1194315	0	4	0	4	0	4	no	1		removed at stage 3	Removed: contains only control runs (4 libraries); no water-deficit group.
+PRJNA1265644	0	3	0	3	0	3	no	1		removed at stage 3	Removed: contains only control runs (3 libraries); no water-deficit group.
+PRJNA383958	2	0	2	0	2	0	no	1		removed at stage 3	Removed: contains only water-deficit runs (2 libraries); no control group.
+PRJNA480179	0	41	0	20	0	20	no	3		removed at stage 3	Removed: contains only control runs (20 libraries); no water-deficit group.
+PRJNA589716	0	6	0	6	0	6	no	2		removed at stage 3	Removed: contains only control runs (6 libraries); no water-deficit group.
+PRJNA593053	0	4	0	2	0	2	no	2		removed at stage 3	Removed: contains only control runs (2 libraries); no water-deficit group.
+PRJNA598295	24	0	24	0	24	0	no	1		removed at stage 3	Removed: contains only water-deficit runs (24 libraries); no control group.
+PRJNA606674	0	1	0	1	0	1	no	1		removed at stage 3	Removed: contains only control runs (1 library); no water-deficit group.
+PRJNA636260	0	6	0	6	0	6	no	1		removed at stage 3	Removed: contains only control runs (6 libraries); no water-deficit group.
+PRJNA719388	0	3	0	3	0	3	no	1		removed at stage 3	Removed: contains only control runs (3 libraries); no water-deficit group.
+PRJNA770031	24	0	22	0	22	0	no	2		removed at stage 3	Removed: contains only water-deficit runs (22 libraries); no control group.
+PRJNA848400	0	3	0	3	0	3	no	1		removed at stage 3	Removed: contains only control runs (3 libraries); no water-deficit group.
+PRJNA882367	4	0	4	0	4	0	no	2		removed at stage 3	Removed: contains only water-deficit runs (4 libraries); no control group.
+PRJNA910309	0	6	0	5	0	5	no	2		removed at stage 3	Removed: contains only control runs (5 libraries); no water-deficit group.
+PRJNA590595	8	2	8	2	8	2	no	2		removed at stage 4	Removed: fewer than three libraries in a group (8 water deficit, 2 control).
+PRJNA628529	6	6	6	4	3	2	yes	1		removed at stage 4	Removed: fewer than three libraries in a group (3 water deficit, 2 control). The 10 quality-passing runs are lane splits of 5 libraries, each deposited under two Experiment accessions.
+PRJNA866695	2	1	2	1	2	1	no	1		removed at stage 4	Removed: fewer than three libraries in a group (2 water deficit, 1 control).
+PRJNA1305544	24	12	24	12	24	12	no	3	yes	removed at stage 5	Removed: no genotype occurs in both groups, so genotype is confounded with treatment. Runs per genotype: ROC22 0 water deficit, 12 control; Zhongzhe No.2 12 water deficit, 0 control; Zhongzhe No.9 12 water deficit, 0 control.

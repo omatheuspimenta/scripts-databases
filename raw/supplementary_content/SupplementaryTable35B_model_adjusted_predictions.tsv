@@ -1,0 +1,11 @@
+threshold	species_group	genes_predicted	pct_of_R570	n_resamples	boot_low	boot_high
+TPM > 0	R570 (reference genotype)	121049	100	1000	100	100
+TPM > 0	Saccharum hybrid cultivar (non-R570)	113875	94.1	1000	91	97.2
+TPM > 0	Saccharum officinarum	111587	92.2	1000	87	96.4
+TPM > 0	Saccharum spontaneum	103771	85.7	1000	81.1	88.8
+TPM > 0	Tripidium arundinaceum (outgroup)	90720	74.9	621	72.5	77.6
+TPM >= 1	R570 (reference genotype)	73611	100	1000	100	100
+TPM >= 1	Saccharum hybrid cultivar (non-R570)	64744	88	1000	80.6	94.9
+TPM >= 1	Saccharum officinarum	63564	86.4	1000	78.4	94.1
+TPM >= 1	Saccharum spontaneum	56082	76.2	1000	69.9	82.8
+TPM >= 1	Tripidium arundinaceum (outgroup)	53334	72.5	621	66	78.1

@@ -1,0 +1,29 @@
+threshold	scope	bioproject	baseline	group	n_baseline	n_group	reliable_in_baseline	lost	gained	pct_lost_of_baseline	lost_to_gained
+TPM > 0	pooled	all	R570 (reference genotype)	Saccharum hybrid cultivar (non-R570)	66	1826	89789	44	5	0.05	8.8
+TPM > 0	pooled	all	R570 (reference genotype)	Saccharum officinarum	66	463	89789	229	20	0.26	11.45
+TPM > 0	pooled	all	R570 (reference genotype)	Saccharum spontaneum	66	215	89789	165	57	0.18	2.89
+TPM > 0	pooled	all	R570 (reference genotype)	Tripidium arundinaceum (outgroup)	66	12	89789	14633	772	16.3	18.95
+TPM > 0	within	PRJEB40481	R570 (reference genotype)	Saccharum hybrid cultivar (non-R570)	36	72	85283	1117	187	1.31	5.97
+TPM > 0	within	PRJEB44302	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	4	4	86230	185	96	0.21	1.93
+TPM > 0	within	PRJNA1075467	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	14	14	22089	226	104	1.02	2.17
+TPM > 0	within	PRJNA910660	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	6	6	90871	6668	1261	7.34	5.29
+TPM > 0	within	PRJEB40481	R570 (reference genotype)	Saccharum spontaneum	36	36	85283	6167	875	7.23	7.05
+TPM > 0	within	PRJEB44302	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	4	3	86230	5012	962	5.81	5.21
+TPM > 0	within	PRJNA1135804	Saccharum officinarum	Saccharum spontaneum	12	12	88670	9240	1367	10.42	6.76
+TPM > 0	within	PRJNA630147	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	216	24	70166	433	3	0.62	144.33
+TPM > 0	within	PRJNA910660	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	6	6	90871	7241	1429	7.97	5.07
+TPM > 0	within	PRJNA770031	Saccharum hybrid cultivar (non-R570)	Tripidium arundinaceum (outgroup)	12	12	79980	9000	1280	11.25	7.03
+TPM >= 1	pooled	all	R570 (reference genotype)	Saccharum hybrid cultivar (non-R570)	66	1826	47978	108	4	0.23	27.0
+TPM >= 1	pooled	all	R570 (reference genotype)	Saccharum officinarum	66	463	47978	567	18	1.18	31.5
+TPM >= 1	pooled	all	R570 (reference genotype)	Saccharum spontaneum	66	215	47978	394	114	0.82	3.46
+TPM >= 1	pooled	all	R570 (reference genotype)	Tripidium arundinaceum (outgroup)	66	12	47978	17417	1759	36.3	9.9
+TPM >= 1	within	PRJEB40481	R570 (reference genotype)	Saccharum hybrid cultivar (non-R570)	36	72	57467	1954	256	3.4	7.63
+TPM >= 1	within	PRJEB44302	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	4	4	49419	208	101	0.42	2.06
+TPM >= 1	within	PRJNA1075467	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	14	14	11033	384	157	3.48	2.45
+TPM >= 1	within	PRJNA910660	Saccharum hybrid cultivar (non-R570)	Saccharum officinarum	6	6	47675	8450	2266	17.72	3.73
+TPM >= 1	within	PRJEB40481	R570 (reference genotype)	Saccharum spontaneum	36	36	57467	10600	1504	18.45	7.05
+TPM >= 1	within	PRJEB44302	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	4	3	49419	7143	1931	14.45	3.7
+TPM >= 1	within	PRJNA1135804	Saccharum officinarum	Saccharum spontaneum	12	12	47391	11627	2947	24.53	3.95
+TPM >= 1	within	PRJNA630147	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	216	24	30285	1422	3	4.7	474.0
+TPM >= 1	within	PRJNA910660	Saccharum hybrid cultivar (non-R570)	Saccharum spontaneum	6	6	47675	10502	3313	22.03	3.17
+TPM >= 1	within	PRJNA770031	Saccharum hybrid cultivar (non-R570)	Tripidium arundinaceum (outgroup)	12	12	36147	8779	3646	24.29	2.41

@@ -1,0 +1,6 @@
+stage	bioprojects	runs	libraries_water_deficit	libraries_control	bioprojects_removed_at_this_stage
+1. Leaf runs annotated water deficit (PECO:0007404) or control (PECO:0001062)	24	281			
+2. Runs passing run-level quality control	23	250			PRJNA428022
+3. BioProjects with quality-passing runs in both groups	8	139	88	46	PRJNA1125051,PRJNA1194315,PRJNA1265644,PRJNA383958,PRJNA480179,PRJNA589716,PRJNA593053,PRJNA598295,PRJNA606674,PRJNA636260,PRJNA719388,PRJNA770031,PRJNA848400,PRJNA882367,PRJNA910309
+4. At least three libraries per group (runs collapsed to sequencing libraries)	5	116	75	41	PRJNA590595,PRJNA628529,PRJNA866695
+5. Genotype not confounded with treatment (final selection)	4	80	51	29	PRJNA1305544
